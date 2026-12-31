@@ -1,0 +1,203 @@
+:root {
+  --main-color: #7dc64c;
+  --secondary-color: #116707;
+  --background-color: #fdd4939e;
+  --hover-color: rgb(212, 86, 110);
+  --text-color: rgba(9, 31, 11, 0.995);
+  --complimentary-color: rgba(255, 157, 224, 0.632);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Outfit";
+  background-color: var(--background-color);
+}
+
+.container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 0.5rem;
+}
+.header-items {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+.logo {
+  font-size: 25px;
+  text-shadow: 0 4px 6px var(--shadow-color);
+  font-weight: 600;
+}
+.logo .logo-design {
+  color: var(--main-color);
+}
+.logo .logo-design1 {
+  color: var(--secondary-color);
+}
+
+header {
+  padding-top: 0.7rem;
+  padding-bottom: 0.7rem;
+  box-shadow: 0 0 10px rgb(155, 143, 143);
+  position: sticky;
+  top: 0;
+  background-color: rgba(209, 255, 148, 0.765);
+  z-index: 99;
+}
+header nav {
+  display: none;
+  font-size: 15px;
+}
+header nav a {
+  text-decoration: none;
+  color: var(--text-color);
+}
+header nav a:hover {
+  color: var(--hover-color);
+  text-decoration: underline;
+}
+header .actions {
+  display: flex;
+  gap: 0.7rem;
+}
+
+/* main section */
+
+section {
+  padding-block: 2rem;
+  border-bottom: 1px solid black;
+}
+
+section h2 {
+  text-align: center;
+  font-weight: 600px;
+  color: var(--secondary-color);
+  padding-bottom: 2rem;
+}
+
+.hero-items .hero-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0px 4px 10px rgba(236, 112, 46, 0.808);
+}
+.hero-items {
+  text-align: center;
+}
+
+.hero-content {
+  padding-top: 2rem;
+}
+.hero-content h1 {
+  color: var(--secondary-color);
+  padding-bottom: 1rem;
+}
+.hero-content h1 span {
+  color: var(--main-color);
+}
+
+.hero-items .actions {
+  display: flex;
+  gap: 0.7rem;
+  justify-content: center;
+}
+
+.hero-content button {
+  border-radius: 20px;
+  padding-inline: 22px;
+  border: none;
+  padding-block: 10px;
+  background-color: var(--main-color);
+  font-size: 13px;
+  cursor: pointer;
+  color: var(--text-color);
+}
+.hero-content button:active {
+  color: rgb(242, 183, 213);
+}
+
+.hero-content p {
+  padding-bottom: 1rem;
+}
+/* benefit styles */
+
+.benefits-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-color);
+}
+.benefits-card span {
+  background-color: rgba(113, 231, 113, 0.354);
+  padding: 1rem;
+  border-radius: 50%;
+  font-size: 2rem;
+}
+.benefits-items {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  header nav {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    align-items: center;
+  }
+
+  .hero-content {
+    padding-top: 0px;
+    font-size: 17px;
+  }
+
+  .hero-items {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    text-align: left;
+    align-items: center;
+  }
+  .hero-items .actions {
+    display: flex;
+    justify-content: left;
+  }
+
+  section {
+    padding-block: 5rem;
+  }
+
+  .benefits-items {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+}
+@media (min-width: 1200px) {
+  .hero-items {
+    gap: 6rem;
+  }
+  .hero-content {
+    font-size: 25px;
+  }
+  .hero-items .actions {
+    gap: 2rem;
+  }
+
+  .hero-items .actions button {
+    padding-inline: 80px;
+    font-size: 15px;
+  }
+  .benefits-items {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+  }
+}
