@@ -1,0 +1,27 @@
+[
+  {
+    "name": "John",
+    "id": 1,
+    "job": "Software Developer"
+  },
+  {
+    "name": "Sarah",
+    "id": 2,
+    "job": "Graphic Designer"
+  },
+  {
+    "name": "Michael",
+    "id": 3,
+    "job": "Teacher"
+  },
+  {
+    "name": "Emma",
+    "id": 4,
+    "job": "Accountant"
+  },
+  {
+    "name": "David",
+    "id": 5,
+    "job": "Web Developer"
+  }
+]
